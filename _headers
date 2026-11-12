@@ -1,0 +1,18 @@
+# Es una demo: que no aparezca en Google.
+/*
+  X-Robots-Tag: noindex, nofollow
+# Caché del navegador (Cloudflare). Imágenes y fuentes: 1 semana. CSS y JS: siempre se revisa si hay versión nueva.
+/*.webp
+  Cache-Control: public, max-age=604800
+/*.jpg
+  Cache-Control: public, max-age=604800
+/*.png
+  Cache-Control: public, max-age=604800
+/*.svg
+  Cache-Control: public, max-age=604800
+/*.woff2
+  Cache-Control: public, max-age=604800
+/*.css
+  Cache-Control: public, max-age=0, must-revalidate
+/*.js
+  Cache-Control: public, max-age=0, must-revalidate
